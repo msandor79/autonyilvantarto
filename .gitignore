@@ -1,0 +1,12 @@
+# Helyi hitelesítési adatok
+/config.local.php
+.env
+.env.*
+# Szerkesztőbeállítások és ideiglenes fájlok
+.vscode/
+.idea/
+*.log
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
